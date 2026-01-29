@@ -1,0 +1,55 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+  <button id="themeToggle">Dark Mode</button>
+  <div class="container">
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <input type="text" id="cityInput" placeholder="Enter city" />
+      <button onclick="searchCity()">Search</button>
+      <div class="current-weather" id="currentWeather"></div>
+      <div id="history" class="history-box"></div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main">
+      <div class="metrics">
+        <div class="metric-card">
+          <i class="fas fa-cloud"></i>
+          <h3>Clouds</h3>
+          <p>--</p>
+        </div>
+        <div class="metric-card">
+          <i class="fas fa-sun"></i>
+          <h3>UV Index</h3>
+          <p>--</p>
+        </div>
+        <div class="metric-card">
+          <i class="fas fa-tachometer-alt"></i>
+          <h3>Pressure</h3>
+          <p>--</p>
+        </div>
+      </div>
+
+      <h2 class="forecast-title">This Week</h2>
+      <div class="forecast-grid" id="forecastGrid"></div>
+
+      <h2>Min/Max Temperature Chart</h2>
+      <canvas id="tempChart" width="400" height="200"></canvas>
+    </div>
+  </div>
+</body>
+
+</html>
